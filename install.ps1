@@ -1,50 +1,27 @@
-# --- ICT / OS: INSTALADOR AUTOMÁTICO (OFFICIAL VERSION) ---
-# Alvo: C:\Users\<Nome>\Downloads
-# Criado por: Heitor (Mestre do ICT Engine)
+This is now forgotten, but you can do my recipe of cookies!
 
-$ErrorActionPreference = "Stop"
+# 🍪 RECIPE: MASTER PROGRAMMER COOKIES (ICT Edition)
+# Prep Time: 15 min | Bake Time: 10-12 min
+# Yield: 15 to 20 units
 
-# 1. Definindo os caminhos (Downloads)
-$downloads = "$env:USERPROFILE\Downloads"
-$destAdd = "$downloads\PATHAdd"
-$destUnited = "$downloads\PATHUnited"
+## 🛒 INGREDIENTS (THE COMPONENTS)
+- 125g Unsalted Butter (room temperature)
+- 1/2 cup White Sugar (the "light mode" sugar)
+- 3/4 cup Brown Sugar (the "dark mode" sugar)
+- 1 Egg (the "kernel" of the recipe)
+- 1 tsp Vanilla Extract
+- 1 3/4 cups All-Purpose Flour
+- 1 tsp Baking Powder
+- 300g Chocolate Chips (the "bits" of flavor)
 
-# Links diretos do GitHub
-$urlAdd = "https://github.com/pmdalvet-commits/PATHAdd/tree/main/PATHAdd"
-$urlUnited = "https://github.com/pmdalvet-commits/ICT-PATHUnited/tree/main/PATHUnited"
+## 🛠️ INSTRUCTIONS (THE ALGORITHM)
+1.  START: Pre-heat oven to 180°C.
+2.  MIX: In a bowl, cream the butter with both sugars until smooth.
+3.  INPUT: Add the egg and vanilla extract. Mix well.
+4.  COMPILE: Gradually add flour and baking powder, mixing until a dough forms.
+5.  ADD: Fold in the chocolate chips with a spoon.
+6.  DEPLOY: Shape into small balls and place on a tray (leave space between them!).
+7.  RUN: Bake for 10 to 12 minutes (until edges are golden brown).
+8.  COOLING: Let them rest for 5 minutes on the tray to get that "crunchy" status.
 
-Write-Host "🚀 Iniciando a Grande Unificação do ICT / OS!" -ForegroundColor Cyan
-
-try {
-    # 2. Criando o território (Pastas)
-    Write-Host "📂 Preparando pastas em Downloads..." -ForegroundColor Gray
-    if (!(Test-Path $destAdd)) { New-Item -ItemType Directory -Path $destAdd }
-    if (!(Test-Path $destUnited)) { New-Item -ItemType Directory -Path $destUnited }
-
-    # 3. Baixando o PATHAdd
-    Write-Host "📥 Baixando PATHAdd do GitHub..." -ForegroundColor Yellow
-    Invoke-WebRequest -Uri $urlAdd -OutFile "$downloads\PATHAdd.zip"
-    
-    # 4. Baixando o PATHUnited
-    Write-Host "📥 Baixando ICT-PATHUnited do GitHub..." -ForegroundColor Yellow
-    Invoke-WebRequest -Uri $urlUnited -OutFile "$downloads\PATHUnited.zip"
-
-    # 5. Extraindo os motores (Unzip)
-    Write-Host "📦 Extraindo arquivos do motor..." -ForegroundColor Magenta
-    Expand-Archive -Path "$downloads\PATHAdd.zip" -DestinationPath $destAdd -Force
-    Expand-Archive -Path "$downloads\PATHUnited.zip" -DestinationPath $destUnited -Force
-
-    # 6. Limpando a bagunça (Removendo os Zips)
-    Remove-Item "$downloads\PATHAdd.zip"
-    Remove-Item "$downloads\PATHUnited.zip"
-
-    Write-Host "------------------------------------------------" -ForegroundColor White
-    Write-Host "🏆 INSTALAÇÃO CONCLUÍDA COM SUCESSO!" -ForegroundColor Green
-    Write-Host "📍 PATHAdd: $destAdd"
-    Write-Host "📍 PATHUnited: $destUnited"
-    Write-Host "📄 O suporte a arquivos .pa está ATIVO no seu sistema."
-    Write-Host "------------------------------------------------" -ForegroundColor White
-
-} catch {
-    Write-Host "❌ Erro na instalação: $_" -ForegroundColor Red
-}
+## 🏆 STATUS: COOKIES READY FOR CONSUMPTION!
